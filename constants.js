@@ -1,0 +1,7 @@
+exports.constants = { // ✅ Sửa: constaints → constants
+  VALIDATION_ERROR: 400,
+  NOT_FOUND_ERROR: 404,
+  UNAUTHORIZED_ERROR: 401,
+  FORBIDDEN_ERROR: 403,
+  INTERNAL_SERVER_ERROR: 500
+};
